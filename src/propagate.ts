@@ -8,7 +8,7 @@ export function computePassages(
   tle: TLE,
   startTime: Date,
   endTime: Date,
-  stepSeconds = 10,
+  stepSeconds = 5,
   geohashPrecision = 1
 ): Passage[] {
   const satrec = satellite.twoline2satrec(tle.line1, tle.line2);
